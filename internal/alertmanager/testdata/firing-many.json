@@ -1,0 +1,75 @@
+{
+  "version": "4",
+  "groupKey": "{}/{team=\"o11y-platform\"}:{alertname=\"TargetDown\", origin=\"o11y-euw3\"}",
+  "truncatedAlerts": 0,
+  "status": "firing",
+  "receiver": "herald-o11y-platform",
+  "groupLabels": {
+    "alertname": "TargetDown",
+    "origin": "o11y-euw3"
+  },
+  "commonLabels": {
+    "alertname": "TargetDown",
+    "origin": "o11y-euw3",
+    "severity": "warning",
+    "team": "o11y-platform"
+  },
+  "commonAnnotations": {},
+  "externalURL": "http://alertmanager-o11y-alertmanager-0:9093",
+  "alerts": [
+    {
+      "status": "firing",
+      "labels": {
+        "alertname": "TargetDown",
+        "origin": "o11y-euw3",
+        "severity": "warning",
+        "team": "o11y-platform",
+        "job": "loki-distributor",
+        "instance": "10.64.192.17:3100"
+      },
+      "annotations": {
+        "summary": "loki-distributor on 10.64.192.17:3100 (o11y-euw3) cannot be scraped."
+      },
+      "startsAt": "2026-11-26T15:10:00.000Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://thanos-ruler-thanos-0:10902/graph?g0.expr=up%7Borigin%3D~%22o11y-euw3%22%7D+%3D%3D+0&g0.tab=1",
+      "fingerprint": "1a2b3c4d5e6f7081"
+    },
+    {
+      "status": "firing",
+      "labels": {
+        "alertname": "TargetDown",
+        "origin": "o11y-euw3",
+        "severity": "warning",
+        "team": "o11y-platform",
+        "job": "loki-ingester",
+        "instance": "10.64.193.4:3100"
+      },
+      "annotations": {
+        "summary": "loki-ingester on 10.64.193.4:3100 (o11y-euw3) cannot be scraped."
+      },
+      "startsAt": "2026-11-26T15:10:30.000Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://thanos-ruler-thanos-0:10902/graph?g0.expr=up%7Borigin%3D~%22o11y-euw3%22%7D+%3D%3D+0&g0.tab=1",
+      "fingerprint": "2b3c4d5e6f708192"
+    },
+    {
+      "status": "resolved",
+      "labels": {
+        "alertname": "TargetDown",
+        "origin": "o11y-euw3",
+        "severity": "warning",
+        "team": "o11y-platform",
+        "job": "thanos-store",
+        "instance": "10.64.192.88:10902"
+      },
+      "annotations": {
+        "summary": "thanos-store on 10.64.192.88:10902 (o11y-euw3) cannot be scraped."
+      },
+      "startsAt": "2026-11-26T15:09:30.000Z",
+      "endsAt": "2026-11-26T15:14:00.000Z",
+      "generatorURL": "http://thanos-ruler-thanos-0:10902/graph?g0.expr=up%7Borigin%3D~%22o11y-euw3%22%7D+%3D%3D+0&g0.tab=1",
+      "fingerprint": "3c4d5e6f708192a3"
+    }
+  ]
+}

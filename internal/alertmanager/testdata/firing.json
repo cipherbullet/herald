@@ -1,0 +1,39 @@
+{
+  "version": "4",
+  "groupKey": "{}/{team=\"o11y-platform\"}:{alertname=\"EdgeSilent\", origin=\"infra-03\"}",
+  "truncatedAlerts": 0,
+  "status": "firing",
+  "receiver": "herald-o11y-platform",
+  "groupLabels": {
+    "alertname": "EdgeSilent",
+    "origin": "infra-03"
+  },
+  "commonLabels": {
+    "alertname": "EdgeSilent",
+    "origin": "infra-03",
+    "severity": "critical",
+    "team": "o11y-platform"
+  },
+  "commonAnnotations": {
+    "summary": "infra-03 has sent no metrics for 5m: its internet, power or collector is down."
+  },
+  "externalURL": "http://alertmanager-o11y-alertmanager-0:9093",
+  "alerts": [
+    {
+      "status": "firing",
+      "labels": {
+        "alertname": "EdgeSilent",
+        "origin": "infra-03",
+        "severity": "critical",
+        "team": "o11y-platform"
+      },
+      "annotations": {
+        "summary": "infra-03 has sent no metrics for 5m: its internet, power or collector is down."
+      },
+      "startsAt": "2026-11-26T14:02:30.000Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://thanos-ruler-thanos-0:10902/graph?g0.expr=group+by+%28origin%29+%28last_over_time%28origin%3Aup%3Apresent%5B7d%5D%29%29+unless+group+by+%28origin%29+%28up%7Borigin%21~%22o11y-euw3%22%7D%29&g0.tab=1",
+      "fingerprint": "8d1c3b2a7f4e6c90"
+    }
+  ]
+}
